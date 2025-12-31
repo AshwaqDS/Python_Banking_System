@@ -11,9 +11,6 @@ Python OOP banking system with JSON persistence, secure login, deposits/withdraw
 - ✅ Interactive CLI menu
 - ✅ CSV/Excel export (Pandas)
 
-## 📱 Demo
-<img src="image.jpg" width="800" alt="Banking System Demo"/>
-
 ## 🛠️ Tech Stack
 - Python standard libraries (json, hashlib, datetime)
 - Jupyter Notebook
